@@ -1,0 +1,13 @@
+[Unit]
+Description=canihazip
+After=network.target
+
+[Service]
+SyslogIdentifier=canihazip
+User=example
+Group=nogroup
+ExecStart=/srv/canihazip/canihazip
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
